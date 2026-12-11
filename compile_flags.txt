@@ -1,0 +1,6 @@
+-std=c++20
+-Wall
+-Wextra
+-Isrc
+-I/opt/homebrew/include/SDL2
+-D_THREAD_SAFE
